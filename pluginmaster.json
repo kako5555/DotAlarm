@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "Kako5555",
+    "Name": "DoT Alarm",
+    "InternalName": "DotAlarm",
+    "AssemblyVersion": "1.2.1.0",
+    "Description": "DoT Manager",
+    "Punchline": "DoT Manager",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/kako5555/DotAlarm",
+    "Tags": [
+      "dot",
+      "scholar",
+      "sound",
+      "alarm",
+      "biolysis"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/kako5555/DotAlarm/releases/download/v1.2.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/kako5555/DotAlarm/releases/download/v1.2.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/kako5555/DotAlarm/releases/download/v1.2.1.0/latest.zip"
+  }
+]
